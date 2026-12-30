@@ -1,26 +1,26 @@
 # GrabIt 📦✨
-> **"Why own it, when you can Grabit?"** — Modern Peer-to-Peer Equipment Rental Marketplace
+> **“Why own it when you can rent it?”** Rent gear from people nearby.
 
-GrabIt connects people who need high-value gear (cameras, drones, power tools, event audio, electronics, and outdoor equipment) with trusted neighbors who own it.
+Say you need a camera for a weekend shoot. With GrabIt, you can find one nearby, check the dates and book it. You can also list gear of your own, from drones and power tools to speakers and camping equipment.
 
 ---
 
 ## 🌟 Key Features
 
-- **"Warm Utility" Design System**: Earthy forest green (`#1F4D3A`), warm cream (`#FAF6EE`), and terracotta (`#D97D3F`) accents. 100% theme design token compliance.
-- **Auto-Sliding Featured Stories Carousel**: Instagram Stories-style animated progress segments with 4s timer, manual swipe reset, and direct product detail navigation.
-- **Dedicated 2-Column Catalog & Instant Search**: Two-column responsive listing grid with categories, price range filters, and live search.
-- **Voice Search Modal**: Speech-to-text integration with Web Speech API support, waveform visualizer, and 1-tap demo voice query chips.
-- **Interactive Calendar Date-Range Picker**: Multi-day month calendar with disabled blackout/booked date guards and smooth range highlight.
-- **Instant Booking & Overlap Protection**: Instant booking flow with automated overlap protection against double-booking.
+- **Colours**: I used forest green (`#1F4D3A`), cream (`#FAF6EE`) and terracotta (`#D97D3F`) throughout the app.
+- **Featured listings**: Each story runs for four seconds. Swipe to reset the timer or tap to open the listing.
+- **Browse**: Search the two-column grid or narrow it down by category and price.
+- **Voice search**: Speak a query using the Web Speech API or tap an example. A waveform shows when the mic is listening.
+- **Dates**: Pick a rental period on the calendar. You can’t select booked or blocked dates.
+- **Booking**: The app checks for overlapping rentals before confirming.
 - **Dual Payment Methods**:
   - **Grabit Wallet**: Instant 1-swipe checkout with dynamic balance verification (₹20,000 balance).
   - **Razorpay**: Cards, UPI, and NetBanking checkout.
-- **Drag-to-Book Slider**: PanResponder gesture-driven slider with snap-back physics and confirmation triggers.
-- **Itemized Booking Receipt**: Clear P2P rental start/pickup date notices, itemized INR breakdowns, copyable reference IDs, and direct booking management.
-- **In-App Messaging & Notifications**: Real-time rental chat, push notification preferences, and booking state alerts.
-- **Dispute & Report Center**: In-app listing and user reporting, cancellation reasons with late cancellation policies, and booking dispute flags.
-- **Owner Suite**: My Listings management (archive, edit, soft/hard delete with booking check) and earnings summary (total earned, pending payouts).
+- **Slide to book**: The PanResponder slider snaps back if you let go too early.
+- **Receipts**: Check pickup dates, charges in INR and your booking reference. You can copy the ID or manage the booking from here.
+- **Messages**: Chat with the owner, follow booking updates and choose which notifications you get.
+- **Disputes**: Report a user or listing, flag a booking or check the late cancellation policy.
+- **Owner tools**: Edit, archive or delete listings after checking bookings. Track earnings and pending payouts in My Listings.
 
 ---
 
